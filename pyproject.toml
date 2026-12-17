@@ -27,6 +27,7 @@ pytest = "~9.2"
 pytest-mock = "~3.17"
 pytest-cov = "~7.1"
 httpx = "*"
+httpx2 = "*"
 black = "~26.10"
 pre-commit = "~4.5"
 
