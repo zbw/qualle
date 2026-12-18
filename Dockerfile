@@ -18,7 +18,7 @@ LABEL maintainer="AutoSE <AutoSE@zbw.eu>"
 ARG POETRY_VIRTUALENVS_CREATE=false
 
 RUN pip install --upgrade pip --no-cache-dir
-RUN pip install poetry gunicorn==25.3.* "uvicorn[standard]==0.49" --no-cache-dir
+RUN pip install poetry gunicorn==27.0.* "uvicorn[standard]==0.54" --no-cache-dir
 
 COPY pyproject.toml poetry.lock README.md  /app/
 
